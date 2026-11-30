@@ -81,7 +81,9 @@ frase_favorita: "El código es poesía que cobra vida"
 <h2 align="center">🏆 Logros & Trofeos 🏆</h2>
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Catsandi06&theme=radical&no-frame=true&no-bg=false&row=1&column=7" alt="GitHub Trophies" />
+ 
+  [![trophy](https://github-profile-trophy.vercel.app/?username=catsandi06&theme=onedark)](https://github.com/ryo-ma/github-profile-trophy)
+  
 </div>
 
 ---
