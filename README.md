@@ -82,7 +82,7 @@ frase_favorita: "El código es poesía que cobra vida"
 
 <div align="center">
  
-  [![Catsandi06's trophy](https://github-profile-trophy.vercel.app/?username=catsandi06&theme=onedark)
+  ![Catsandi06's trophy](https://github-profile-trophy.vercel.app/?username=catsandi06&theme=onedark)
   
 </div>
 
@@ -111,7 +111,7 @@ frase_favorita: "El código es poesía que cobra vida"
 
 <div align="center">
   
-  [![Catsandi06's Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=catsandi06&theme=dracula)
+  ![Catsandi06's Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=catsandi06&theme=dracula)
 
 </div>
 
