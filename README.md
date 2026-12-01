@@ -14,19 +14,15 @@
 
 ```yaml
 nombre: Nichel
-ubicación: 🌎 Explorando el mundo digital
+ubicación: San Cristobál de la Laguna (Tenerife)
 rol: Full Stack Developer
 intereses:
   - Desarrollo Web & Mobile
   - Inteligencia Artificial
-  - Open Source
   - UI/UX Design
   - Ciberseguridad
 estudiando_actualmente:
-  - Arquitecturas avanzadas
-  - Machine Learning
-  - DevOps & Cloud
-frase_favorita: "El código es poesía que cobra vida"
+ - Desarrollo de aplicaciones multiplataforma (DAM)
 ```
 
 ---
